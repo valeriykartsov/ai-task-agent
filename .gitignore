@@ -5,3 +5,24 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 .old
+backups/
+
+# Секреты
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Артефакты
+node_modules/
+dist/
+build/
+
+# Рабочие заметки
+.notes/
+scratch/
+*.tmp
+
+# IDE
+.idea/
+.vscode/
